@@ -3,12 +3,13 @@
    {
     "urlref": "/doc/applicatieprofiel/signalisatievlaanderen",
     "seealso": "/doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV",
+    "dummy": 0,
     "type": "ap"
   },
   {
     "urlref": "/doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV",
     "repository": "https://github.com/Informatievlaanderen/OSLOthema-wegenenverkeer",
-    "branchtag": "51e19971611cbd370cadc7e0ad9da2463a3bfe2a",
+    "branchtag": "2dc1ae76d2ced0cbaa6aee061974570b2d3675bb",
     "name": "signalisatievlaanderen",
     "navigation": {
       "prev": "",
