@@ -1,0 +1,17 @@
+[
+  {
+    "urlref": "/doc/implementatiemodel/riolering/ontwerpdocument/DEV",
+    "repository": "https://github.com/Informatievlaanderen/OSLOthema-wegenenverkeer",
+    "branchtag": "6e8be882eb11427f58cc4fa692599688b79ff9c6",
+    "name": "riolering",
+    "navigation": {
+      "prev": "/doc/implementatiemodel/riolering/ontwerpdocument/2.20.0"
+    }
+  },
+  {
+    "urlref": "/doc/implementatiemodel/riolering",
+    "seealso": "/doc/implementatiemodel/riolering/ontwerpdocument/DEV",
+    "type": "ap",
+    "dummy": 1
+  }
+]
