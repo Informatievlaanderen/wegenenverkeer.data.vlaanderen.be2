@@ -3,7 +3,7 @@
    {
     "urlref": "/doc/applicatieprofiel/signalisatievlaanderen",
     "seealso": "/doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV",
-    "dummy": "002",
+    "dummy": "003",
     "type": "ap"
   },
   {
@@ -13,7 +13,7 @@
     "name": "signalisatievlaanderen",
     "navigation": {
       "prev": "",
-    "dummy": "002"
+    "dummy": "003"
     }
   }
 ]

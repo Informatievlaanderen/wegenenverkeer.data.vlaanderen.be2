@@ -1,7 +1,7 @@
 {
   "primeLanguage": "nl",
   "otherLanguages": [],
-  "hostname": "https://wegenenverkeer.data.dev-vlaanderen.be",
+  "hostname": "https://wegenenverkeer.data.dev-vlaanderen.be/",
   "domain": "wegenenverkeer.data.vlaanderen.be",
   "publicationpoints": ["dev"],
   "generatedrepository": {
